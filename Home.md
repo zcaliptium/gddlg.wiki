@@ -10,3 +10,5 @@ Welcome to the **GDDlg** wiki!
     - Find ``Plugin Settings -> Gddlg``.
     - Add path. For example: ``res://assets/data/items/``
 5. Congrats! You can use it. Feel free to integrate into your mechanics.
+
+## Check the right sidebar! There are links to different pages! -->
