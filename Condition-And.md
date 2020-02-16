@@ -1,6 +1,9 @@
 File: ``GDDlg_ConditionAnd.gd``  
 Registry name: ``and``
 
+## Description
+Condition will pass if all child conditions will pass.
+
 ## Truth Table
 | A | B | Out |
 |---|---|-----|
