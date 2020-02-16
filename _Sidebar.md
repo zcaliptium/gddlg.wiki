@@ -2,8 +2,8 @@
 
 ## Conditions
 ### Constants
-* [True][condition_true]
-* [False][condition_false]
+* [True][condition_true_and_false]
+* [False][condition_true_and_false]
 ### Logic Operators
 * [Not][condition_not]
 * [And][condition_and]
@@ -11,8 +11,7 @@
 * [Nor][condition_nor]
 
 [home]: https://github.com/zcaliptium/gddlg/wiki/Home
-[condition_True]: https://github.com/zcaliptium/gddlg/wiki/Home
-[condition_false]: https://github.com/zcaliptium/gddlg/wiki/Home
+[condition_true_and_false]: https://github.com/zcaliptium/gddlg/wiki/Condition-Constants-True-and-False
 
 [condition_not]: https://github.com/zcaliptium/gddlg/wiki/Condition-Not
 [condition_and]: https://github.com/zcaliptium/gddlg/wiki/Condition-And
