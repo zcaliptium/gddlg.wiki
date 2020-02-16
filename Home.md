@@ -8,7 +8,7 @@ Welcome to the **GDDlg** wiki!
 4. You should specify at least one path with item JSONs.
     - Go to ``Project Settings -> General``.
     - Find ``Plugin Settings -> Gddlg``.
-    - Add path. For example: ``res://assets/data/items/``
+    - Add path. For example: ``res://assets/data/dialogs/``
 5. Congrats! You can use it. Feel free to integrate into your mechanics.
 
 ## Check the right sidebar! There are links to different pages! -->
