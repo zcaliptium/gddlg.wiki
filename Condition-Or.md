@@ -2,7 +2,7 @@ File: ``GDDlg_ConditionOr.gd``
 Registry name: ``or``
 
 ## Description
-Condition will pass if **any of** child conditions will pass.
+Returns ``TRUE`` if **any of** child conditions is ``TRUE``.
 
 ## Truth Table
 | A | B | Out |
