@@ -17,4 +17,4 @@
 [condition_and]: https://github.com/zcaliptium/gddlg/wiki/Condition-And
 [condition_nor]: https://github.com/zcaliptium/gddlg/wiki/Home
 [condition_not]: https://github.com/zcaliptium/gddlg/wiki/Home
-[condition_or]: https://github.com/zcaliptium/gddlg/wiki/Home
+[condition_or]: https://github.com/zcaliptium/gddlg/wiki/Condition-Or
