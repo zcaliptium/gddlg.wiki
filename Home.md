@@ -1,4 +1,4 @@
-Welcome to the gddlg wiki!
+Welcome to the **GDDlg** wiki!
 
 ## Installation
 1. Create ``addons/`` folder at your project root.
