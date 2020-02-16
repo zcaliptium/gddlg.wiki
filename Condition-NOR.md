@@ -2,7 +2,7 @@ File: ``GDDlg_ConditionNor.gd``
 Registry name: ``nor``
 
 ## Description
-``NOR`` stands for ``NOT OR``. So it returns inverted result of OR condition.  
+``NOR`` stands for ``NOT OR``. So it returns inverted result of ``OR`` condition.  
 Returns ``TRUE`` if **all** child conditions are ``FALSE``.
 
 ## Truth Table
