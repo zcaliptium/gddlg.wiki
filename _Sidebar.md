@@ -1,5 +1,5 @@
 [Home][home]
-
+* [Dialog File][dialog_file]
 ## Conditions
 ### Constants
 * [True][condition_true_and_false]
@@ -11,6 +11,7 @@
 * [Nor][condition_nor]
 
 [home]: https://github.com/zcaliptium/gddlg/wiki/Home
+[dialog_file]: https://github.com/zcaliptium/gddlg/wiki/Dialog-File
 [condition_true_and_false]: https://github.com/zcaliptium/gddlg/wiki/Condition-Constants-True-and-False
 
 [condition_not]: https://github.com/zcaliptium/gddlg/wiki/Condition-Not
