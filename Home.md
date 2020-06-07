@@ -9,6 +9,7 @@ Appears to be data-driven core solution for the dialog system. It tries to be ge
  - Built-in JSON parser for [Dialog Definitions][dialog_definition];
    - See [Dialog File][dialog_file] for example;
  - Conditions system;
+   - Allows making custom conditions as scripts;
 
 ## Installation
 1. Create ``addons/`` folder at your project root.
