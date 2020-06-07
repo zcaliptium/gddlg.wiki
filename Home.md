@@ -9,6 +9,8 @@ Appears to be data-driven core solution for the dialog system. It tries to be ge
  - Built-in JSON parser for [Dialog Definitions][dialog_definition];
    - See [Dialog File][dialog_file] for example;
  - Conditions system;
+   - Has constants (True & False);
+   - Has basic Logic Operators (see corresponding section at sidebar --->);
    - Allows making custom conditions as scripts;
 
 ## Installation
