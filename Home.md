@@ -1,5 +1,15 @@
 Welcome to the **GDDlg** wiki!
 
+## Description
+Appears to be data-driven core solution for the dialog system. It tries to be generic as possible so it has nothing about dialog GUIs.
+
+## Features:
+ - Lightweight solution;
+ - Dialog Database;
+ - Built-in JSON parser for [Dialog Definitions][dialog_definition];
+   - See [Dialog File][dialog_file] for example;
+ - Conditions system;
+
 ## Installation
 1. Create ``addons/`` folder at your project root.
 2. Clone repository into that folder to have ``addons/gddlg/``.
@@ -12,3 +22,6 @@ Welcome to the **GDDlg** wiki!
 5. Congrats! You can use it. Feel free to integrate into your mechanics.
 
 ## Check the right sidebar! There are links to different pages! -->
+
+[dialog_definition]: https://github.com/zcaliptium/gddlg/wiki/Dialog-Definition
+[dialog_file]: https://github.com/zcaliptium/gddlg/wiki/Dialog-File
