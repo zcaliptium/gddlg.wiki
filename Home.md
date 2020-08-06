@@ -6,8 +6,11 @@ Welcome to the **GDDlg** wiki!
 ## Features:
  - 100% written in GDScript;
  - Lightweight solution;
+   - Small set of scripts;
+   - No extra dependencies;
  - Dialog Database;
- - Built-in JSON parser for [Dialog Definitions][dialog_definition];
+ - Data-driven;
+   - Built-in JSON parser for [Dialog Definitions][dialog_definition];
    - See [Dialog File][dialog_file] for example;
  - Conditions system;
    - Has constants (True & False);
