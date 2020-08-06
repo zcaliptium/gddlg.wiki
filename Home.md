@@ -1,7 +1,7 @@
 Welcome to the **GDDlg** wiki!
 
 ## Description
-Appears to be data-driven core solution for the dialog system. It tries to be generic as possible so it has nothing about dialog GUIs.
+**GDDlg** (Godot Dialog) - appears to be data-driven core solution for the dialog system. It tries to be generic as possible so it has nothing about dialog GUIs.
 
 ## Features:
  - Lightweight solution;
