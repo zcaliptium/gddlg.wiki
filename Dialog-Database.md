@@ -1,4 +1,10 @@
 File: ``GDDlg_DialogDB.gd``  
 
 ## Description
-Dialog database stores all the dialog definitions, conditions, dialog attributes and option attributes.
+Dialog database is a singleton entity that stores all the **Data** needed to have dialogs operational.
+
+Data:
+ * Dialog definitions;
+ * Conditions;
+ * Dialog Attributes;
+ * Option Attributes.
