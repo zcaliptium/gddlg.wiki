@@ -12,7 +12,7 @@ Welcome to the **GDDlg** wiki!
  - Conditions system;
    - Has constants (True & False);
    - Has basic Logic Operators (see corresponding section at sidebar --->);
-   - Allows making custom conditions as scripts;
+   - Allows making custom conditions with scripts;
 
 ## Installation
 1. Create ``addons/`` folder at your project root.
