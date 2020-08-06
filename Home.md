@@ -19,7 +19,7 @@ Welcome to the **GDDlg** wiki!
 2. Clone repository into that folder to have ``addons/gddlg/``.
    - If your project uses Git too then you can add this project as **submodule**.
 3. Enable plugin at ``Project Setttings -> Plugins`` menu.
-4. You should specify at least one path with item JSONs.
+4. You should specify at least one path with dialog JSONs.
     - Go to ``Project Settings -> General``.
     - Find ``Plugin Settings -> Gddlg``.
     - Add path. For example: ``res://assets/data/dialogs/``
