@@ -4,6 +4,7 @@ Welcome to the **GDDlg** wiki!
 **GDDlg** (Godot Dialog) - appears to be data-driven core solution for the dialog system. It tries to be generic as possible so it has nothing about dialog GUIs.
 
 ## Features:
+ - 100% written in GDScript;
  - Lightweight solution;
  - Dialog Database;
  - Built-in JSON parser for [Dialog Definitions][dialog_definition];
