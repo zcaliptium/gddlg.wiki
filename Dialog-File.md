@@ -1,5 +1,5 @@
 ## Description
-**Dialog Files** are simple JSON configs used to represent dialogs. Should be stored at one of directories you specify in plugin settings. See [Dialog Definition][dialog_definition] to understand meanings of each field.
+**Dialog Files** are simple JSON configs used to represent dialogs. Should be stored at one of directories you specify in plugin settings. See [Dialog Definition][dialog_definition] to understand purpose of each field.
 
 ### Example
 ```json
