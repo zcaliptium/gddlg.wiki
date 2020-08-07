@@ -8,7 +8,7 @@ Welcome to the **GDDlg** wiki!
  - Lightweight solution;
    - Small set of scripts;
    - No extra dependencies;
- - Dialog Database;
+ - [Dialog Database][dialog_db];
  - Data-driven;
    - Built-in JSON parser for [Dialog Definitions][dialog_definition];
    - See [Dialog File][dialog_file] for example;
@@ -32,3 +32,4 @@ Welcome to the **GDDlg** wiki!
 
 [dialog_definition]: https://github.com/zcaliptium/gddlg/wiki/Dialog-Definition
 [dialog_file]: https://github.com/zcaliptium/gddlg/wiki/Dialog-File
+[dialog_db]: https://github.com/zcaliptium/gddlg/wiki/Dialog-Database
