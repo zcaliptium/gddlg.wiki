@@ -14,7 +14,7 @@ It has JSON representation - see [Dialog File][dialog_file].
 Unique **String** that used to refer dialog at [Dialog Database][dialog_db]. Should NOT be altered anyhow by your code it should be same as key-string used at database.
 
 ### Dialog Attributes
-Some constants related to specific dialog. It lays on your own that attributes you will have. For example you can make attribute named ``text`` and store there text that will be shown to player in a dialog box.
+Set of **constants** related to specific dialog. It lays on your own that attributes you will have. For example you can make attribute named ``text`` and store there text that will be shown to player in a dialog box.
 
 ### Dialog Options
 Simply - answers available for specific dialog.
