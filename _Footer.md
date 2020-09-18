@@ -1,1 +1,1 @@
-https://godotengine.org/asset-library/asset/404
+https://godotengine.org/asset-library/asset/404 | Other projects: https://github.com/zcaliptium/gdinv
